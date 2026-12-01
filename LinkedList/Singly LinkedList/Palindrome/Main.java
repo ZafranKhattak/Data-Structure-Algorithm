@@ -1,4 +1,4 @@
-
+package LinkedList.Palindrome;
 import java.util.Scanner;
 
 class Node {
